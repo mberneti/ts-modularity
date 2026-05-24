@@ -1,0 +1,5 @@
+{
+  "excludeOther": true,
+  "modularityThreshold": 0.4,
+  "modules": ["test-project/*"]
+}

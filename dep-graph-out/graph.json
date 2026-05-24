@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "generated": "2026-05-24T15:29:42.101Z",
+    "srcDir": "",
+    "totalFiles": 19,
+    "totalEdges": 11,
+    "totalClusters": 4,
+    "clusterDepth": 1
+  },
+  "clusters": [
+    {
+      "id": "test-project/a",
+      "label": "a",
+      "files": 3,
+      "outEdges": 0,
+      "inEdges": 2,
+      "internalEdges": 2,
+      "modularity": 0.5,
+      "coupling": 2,
+      "cohesion": 2
+    },
+    {
+      "id": "test-project/b",
+      "label": "b",
+      "files": 3,
+      "outEdges": 2,
+      "inEdges": 1,
+      "internalEdges": 2,
+      "modularity": 0.4,
+      "coupling": 3,
+      "cohesion": 2
+    },
+    {
+      "id": "test-project/d",
+      "label": "d",
+      "files": 3,
+      "outEdges": 0,
+      "inEdges": 1,
+      "internalEdges": 3,
+      "modularity": 0.75,
+      "coupling": 1,
+      "cohesion": 3
+    },
+    {
+      "id": "test-project/c",
+      "label": "c",
+      "files": 1,
+      "outEdges": 2,
+      "inEdges": 0,
+      "internalEdges": 0,
+      "modularity": 0,
+      "coupling": 2,
+      "cohesion": 0
+    }
+  ],
+  "clusterEdges": [
+    {
+      "source": "test-project/b",
+      "target": "test-project/a",
+      "weight": 1
+    },
+    {
+      "source": "test-project/b",
+      "target": "test-project/d",
+      "weight": 1
+    },
+    {
+      "source": "test-project/c",
+      "target": "test-project/a",
+      "weight": 1
+    },
+    {
+      "source": "test-project/c",
+      "target": "test-project/b",
+      "weight": 1
+    }
+  ],
+  "files": [
+    {
+      "id": "test-project/a/a1.ts",
+      "label": "a1.ts",
+      "path": "test-project/a/a1.ts",
+      "cluster": "test-project/a",
+      "clusterLabel": "a",
+      "imports": 0,
+      "importedBy": 4
+    },
+    {
+      "id": "test-project/d/d1.ts",
+      "label": "d1.ts",
+      "path": "test-project/d/d1.ts",
+      "cluster": "test-project/d",
+      "clusterLabel": "d",
+      "imports": 0,
+      "importedBy": 3
+    },
+    {
+      "id": "test-project/b/b1.ts",
+      "label": "b1.ts",
+      "path": "test-project/b/b1.ts",
+      "cluster": "test-project/b",
+      "clusterLabel": "b",
+      "imports": 0,
+      "importedBy": 2
+    },
+    {
+      "id": "test-project/b/b2.ts",
+      "label": "b2.ts",
+      "path": "test-project/b/b2.ts",
+      "cluster": "test-project/b",
+      "clusterLabel": "b",
+      "imports": 2,
+      "importedBy": 1
+    },
+    {
+      "id": "test-project/d/d3.ts",
+      "label": "d3.ts",
+      "path": "test-project/d/d3.ts",
+      "cluster": "test-project/d",
+      "clusterLabel": "d",
+      "imports": 1,
+      "importedBy": 1
+    },
+    {
+      "id": "test-project/a/a2.ts",
+      "label": "a2.ts",
+      "path": "test-project/a/a2.ts",
+      "cluster": "test-project/a",
+      "clusterLabel": "a",
+      "imports": 1,
+      "importedBy": 0
+    },
+    {
+      "id": "test-project/a/a3.ts",
+      "label": "a3.ts",
+      "path": "test-project/a/a3.ts",
+      "cluster": "test-project/a",
+      "clusterLabel": "a",
+      "imports": 1,
+      "importedBy": 0
+    },
+    {
+      "id": "test-project/b/b3.ts",
+      "label": "b3.ts",
+      "path": "test-project/b/b3.ts",
+      "cluster": "test-project/b",
+      "clusterLabel": "b",
+      "imports": 2,
+      "importedBy": 0
+    },
+    {
+      "id": "test-project/c/c1.ts",
+      "label": "c1.ts",
+      "path": "test-project/c/c1.ts",
+      "cluster": "test-project/c",
+      "clusterLabel": "c",
+      "imports": 2,
+      "importedBy": 0
+    },
+    {
+      "id": "test-project/d/d2.ts",
+      "label": "d2.ts",
+      "path": "test-project/d/d2.ts",
+      "cluster": "test-project/d",
+      "clusterLabel": "d",
+      "imports": 2,
+      "importedBy": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "test-project/a/a2.ts",
+      "target": "test-project/a/a1.ts"
+    },
+    {
+      "source": "test-project/a/a3.ts",
+      "target": "test-project/a/a1.ts"
+    },
+    {
+      "source": "test-project/b/b2.ts",
+      "target": "test-project/a/a1.ts"
+    },
+    {
+      "source": "test-project/b/b2.ts",
+      "target": "test-project/d/d1.ts"
+    },
+    {
+      "source": "test-project/b/b3.ts",
+      "target": "test-project/b/b1.ts"
+    },
+    {
+      "source": "test-project/b/b3.ts",
+      "target": "test-project/b/b2.ts"
+    },
+    {
+      "source": "test-project/c/c1.ts",
+      "target": "test-project/a/a1.ts"
+    },
+    {
+      "source": "test-project/c/c1.ts",
+      "target": "test-project/b/b1.ts"
+    },
+    {
+      "source": "test-project/d/d2.ts",
+      "target": "test-project/d/d1.ts"
+    },
+    {
+      "source": "test-project/d/d2.ts",
+      "target": "test-project/d/d3.ts"
+    },
+    {
+      "source": "test-project/d/d3.ts",
+      "target": "test-project/d/d1.ts"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "ts-modularity",
+  "version": "0.1.0",
+  "description": "TypeScript dependency graph generator with interactive visualization",
+  "keywords": ["typescript", "dependency-graph", "modularity", "visualization"],
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "ts-modularity": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md", "CHANGELOG.md"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "postbuild": "chmod +x dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}
